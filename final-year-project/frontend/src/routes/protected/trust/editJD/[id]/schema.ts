@@ -16,7 +16,9 @@ export const formSchema = z.object({
 					id: z.number(),
 					present: z.boolean().optional(),
 					page_numbers: z.string().nullable(),
-					description: z.string().nullable()
+					description: z.string().nullable(),
+					rcr_comments: z.string().nullable(),
+					rsa_comments: z.string().nullable()
 				})
 			})
 			.refine(
