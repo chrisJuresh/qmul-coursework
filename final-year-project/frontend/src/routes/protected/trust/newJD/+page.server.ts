@@ -7,14 +7,8 @@ import { getUserTrust, getSpecialities, postJD } from '$lib/api.js';
 
 export const load: PageServerLoad = async ({ cookies }) => {
 	const token = cookies.get('token');
-	let user_trust;
-	try {
-		user_trust = await getUserTrust(token);
-	} catch {
-		//
-	}
 	return {
-		user_trust: user_trust,
+		user_trust: await getUserTrust(token),
 		specialities: await getSpecialities(),
 		form: await superValidate(zod(formSchema))
 	};
