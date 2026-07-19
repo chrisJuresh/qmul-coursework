@@ -1,0 +1,39 @@
+
+\begin{textblock*}{3cm}(0cm,-1cm) % {block width} (coords)
+    \begin{tikzpicture}
+        \fill[ERDCRed] (0,0) rectangle (3,29.1); % Fill for the sidebar
+        \draw[white, thick] (0.1,0.1) rectangle (2.9,29.11); % White border for aesthetic
+    \end{tikzpicture}
+\end{textblock*}
+
+% Add vertical text for the book title
+\begin{textblock*}{40cm}(1cm,10cm) % Adjust the width and position of the text block to accommodate larger text
+    \rotatebox{90}{
+        \fontsize{40}{48}\selectfont % Adjusted for better fit
+        \textbf{\color{white}Part Three} % Change text here
+    }
+\end{textblock*}
+\newgeometry{left=5.81cm, top=1in, bmargin=1in, right=1in}
+\begin{center}
+\section{Activity Theory \hspace{0.1cm} \color{white}3}
+\end{center}
+\subsection{Comparison with Distributed Cognition}
+
+Distributed Cognition (DC) analysis, formalised by \citeauthor{hutchins_cognition_1995} in \citetitle{hutchins_cognition_1995} (\citeyear{hutchins_cognition_1995}), excels in mapping out the flow and processing of information between humans and systems. However, it does not inherently focus on potential issues within social, cultural, and historical factors. 
+
+Activity Theory (AT) instead focuses on social-sciences. The diagram in Figure \ref{fig:activity} represents the model created by \citeauthor{engestrom_learning_1987} in \citetitle{engestrom_learning_1987} (\citeyear{engestrom_learning_1987}). In this design, it may reveal how users' understanding and responses to feedback are influenced by their social and cultural context. It would shed light on potential conflicts within the AT, such as resistance to being monitored, or differing perceptions of feedback from the system. However, it does not go into much detail of the cognitive processes and flow of information compared to DC analysis.
+
+Aside from being far more time consuming, DC analysis gives us far more insights into the system. While AT is a fixed model, DC analysis is far more flexible, and we can choose to delve into the social and cultural factors within a DC analysis. However, there may still be value in a full AT analysis, as it may reveal undiscovered conflicts and motivations.
+
+\subsection{Activity Diagram}
+\vspace{-0.3cm}
+\begin{center}
+\begin{figure}[h]
+    \centering
+    \frame{\includegraphics[width=1\textwidth]{images/activity}}
+    \caption{Activity Diagram}
+\label{fig:activity}
+\end{figure}
+\vspace{-1cm}
+\end{center}
+\restoregeometry

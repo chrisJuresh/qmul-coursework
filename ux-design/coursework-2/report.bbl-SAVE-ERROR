@@ -1,0 +1,94 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{engestrom_learning_1987}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fe15434795118c30db65ef95c8ac9223}{%
+           family={Engeström},
+           familyi={E\bibinitperiod},
+           given={Yrjö},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Helsinki}%
+      }
+      \list{publisher}{1}{%
+        {Orienta-Konsultit Oy}%
+      }
+      \strng{namehash}{fe15434795118c30db65ef95c8ac9223}
+      \strng{fullhash}{fe15434795118c30db65ef95c8ac9223}
+      \strng{bibnamehash}{fe15434795118c30db65ef95c8ac9223}
+      \strng{authorbibnamehash}{fe15434795118c30db65ef95c8ac9223}
+      \strng{authornamehash}{fe15434795118c30db65ef95c8ac9223}
+      \strng{authorfullhash}{fe15434795118c30db65ef95c8ac9223}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{9789519593326}
+      \field{pagetotal}{368}
+      \field{shorttitle}{Learning by expanding}
+      \field{title}{Learning by expanding: an activity-theoretical approach to developmental research}
+      \field{year}{1987}
+      \field{dateera}{ce}
+      \keyw{Active learning}
+    \endentry
+    \entry{hutchins_cognition_1995}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9120f90e175141b28a649072fed95ffc}{%
+           family={Hutchins},
+           familyi={H\bibinitperiod},
+           given={Edwin},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, Mass}%
+      }
+      \list{publisher}{1}{%
+        {{MIT} Press}%
+      }
+      \strng{namehash}{9120f90e175141b28a649072fed95ffc}
+      \strng{fullhash}{9120f90e175141b28a649072fed95ffc}
+      \strng{bibnamehash}{9120f90e175141b28a649072fed95ffc}
+      \strng{authorbibnamehash}{9120f90e175141b28a649072fed95ffc}
+      \strng{authornamehash}{9120f90e175141b28a649072fed95ffc}
+      \strng{authorfullhash}{9120f90e175141b28a649072fed95ffc}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780262082310}
+      \field{pagetotal}{381}
+      \field{title}{Cognition in the wild}
+      \field{year}{1995}
+      \field{dateera}{ce}
+      \keyw{Distributed cognition,Navigation,Psychological aspects,Psychology,Naval}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
